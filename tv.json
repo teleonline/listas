@@ -18,7 +18,7 @@
                         {
                             "name": "La 1",
                             "web": "https://www.rtve.es/play/videos/directo/la-1/",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/La%201.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/la-1-b7321309.png",
                             "epg_id": "La.1.es",
                             "options": [
                                 {
@@ -45,7 +45,7 @@
                         {
                             "name": "La 2",
                             "web": "https://www.rtve.es/play/videos/directo/la-2/",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/La%202.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/la-2-770eb86f.png",
                             "epg_id": "La.2.es",
                             "options": [
                                 {
@@ -72,7 +72,7 @@
                         {
                             "name": "Antena 3",
                             "web": "https://www.atresplayer.com/directos/antena3/",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Antena%203.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/antena-3-1d0453eb.png",
                             "epg_id": "Antena.3.es",
                             "options": [],
                             "catchup": {
@@ -86,7 +86,7 @@
                         {
                             "name": "Cuatro",
                             "web": "https://www.mitele.es/directo/cuatro",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Cuatro.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/cuatro-f1fdc52a.png",
                             "epg_id": "Cuatro.es",
                             "options": [],
                             "catchup": {
@@ -100,7 +100,7 @@
                         {
                             "name": "Telecinco",
                             "web": "https://www.mitele.es/directo/telecinco",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Telecinco.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/telecinco-a6182426.png",
                             "epg_id": "Telecinco.es",
                             "catchup": {
                                 "provider": "mediaset",
@@ -114,7 +114,7 @@
                         {
                             "name": "La Sexta",
                             "web": "https://www.atresplayer.com/directos/lasexta/",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/La%20Sexta.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/la-sexta-e84f9faf.png",
                             "epg_id": "laSexta.es",
                             "options": [],
                             "catchup": {
@@ -128,7 +128,7 @@
                         {
                             "name": "Neox",
                             "web": "https://www.atresplayer.com/directos/neox/",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Neox.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/neox-18bf22fb.png",
                             "epg_id": "Neox.es",
                             "options": [],
                             "catchup": {
@@ -142,7 +142,7 @@
                         {
                             "name": "Nova",
                             "web": "https://www.atresplayer.com/directos/nova/",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Nova.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/nova-5a448e4d.png",
                             "epg_id": "Nova.es",
                             "options": [],
                             "catchup": {
@@ -156,7 +156,7 @@
                         {
                             "name": "Mega",
                             "web": "https://www.atresplayer.com/directos/mega/",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Mega.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/mega-2fc7650e.png",
                             "epg_id": "Mega.es",
                             "options": [],
                             "catchup": {
@@ -170,7 +170,7 @@
                         {
                             "name": "Atreseries",
                             "web": "https://www.atresplayer.com/directos/atreseries/",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Atreseries.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/atreseries-c1a45ea5.png",
                             "epg_id": "Atreseries.es",
                             "options": [],
                             "catchup": {
@@ -198,7 +198,7 @@
                         {
                             "name": "Energy",
                             "web": "https://www.mitele.es/directo/energy",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Energy.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/energy-cf15fa24.png",
                             "epg_id": "Energy.es",
                             "options": [],
                             "catchup": {
@@ -212,7 +212,7 @@
                         {
                             "name": "Divinity",
                             "web": "https://www.mitele.es/directo/divinity",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Divinity.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/divinity-8de3cf19.png",
                             "epg_id": "Divinity.es",
                             "options": [],
                             "catchup": {
@@ -226,7 +226,7 @@
                         {
                             "name": "Be Mad",
                             "web": "https://www.mitele.es/directo/bemad",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Be%20Mad.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/be-mad-34b87d45.png",
                             "epg_id": "Be.Mad.es",
                             "options": [],
                             "catchup": {
@@ -240,7 +240,7 @@
                         {
                             "name": "DMAX",
                             "web": "https://dmax.marca.com/en-directo",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DMAX.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/dmax-99146bba.png",
                             "epg_id": "DMAX.es",
                             "options": [
                                 {
@@ -254,7 +254,7 @@
                         {
                             "name": "TRECE",
                             "web": "https://www.cope.es/directos/trece",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/TRECE.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/trece-fd2f658f.png",
                             "epg_id": "TRECE.es",
                             "options": [
                                 {
@@ -272,7 +272,7 @@
                         {
                             "name": "El Toro TV",
                             "web": "https://eltorotv.com/tv-en-directo",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/El%20Toro%20TV.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/el-toro-tv-b1236a8c.png",
                             "epg_id": "El.Toro.TV.es",
                             "options": [
                                 {
@@ -317,7 +317,7 @@
                         {
                             "name": "Ten",
                             "web": "https://tentv.es",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Ten.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/ten-f032bf1a.png",
                             "epg_id": "TEN.es",
                             "options": [
                                 {
@@ -334,7 +334,7 @@
                         {
                             "name": "DKISS",
                             "web": "https://www.dkiss.es",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DKISS.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/dkiss-910fccd9.png",
                             "epg_id": "DKISS.es",
                             "options": [
                                 {
@@ -351,7 +351,7 @@
                         {
                             "name": "Paramount Network",
                             "web": "",
-                            "logo": "https://graph.facebook.com/ParamountNetworkES/picture?width=200&height=200",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/paramount-network-f14ec282.png",
                             "epg_id": "Paramount.Network.es",
                             "options": [
                                 {
@@ -368,7 +368,7 @@
                         {
                             "name": "BOM Cine",
                             "web": "https://www.bomcine.com",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/BOM%20Cine.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/bom-cine-61ca60c7.png",
                             "epg_id": "BOM.Cine.es",
                             "options": [
                                 {
@@ -399,7 +399,7 @@
                         {
                             "name": "Star TVE",
                             "web": "https://www.rtve.es/play/videos/directo/play-plus-europa/star-hd/",
-                            "logo": "https://teleonline.org/wp-content/uploads/2026/04/322583677_844046950227383_1975546257245917530_n.jpg",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/star-tve-1ca02041.png",
                             "options": [
                                 {
                                     "format": "m3u8",
@@ -413,7 +413,7 @@
                         {
                             "name": "La Séptima",
                             "web": "https://x.com/la_septima_tv",
-                            "logo": "https://teleonline.org/wp-content/uploads/2019/02/la-septima-tv-blanco.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/la-septima-9afbd0d0.png",
                             "nivel": "2",
                             "options": [
                                 {
@@ -454,7 +454,7 @@
                         {
                             "name": "Euronews",
                             "web": "https://es.euronews.com/live",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/EuroNews.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/euronews-6c33f488.png",
                             "epg_id": "Euronews.es",
                             "options": [
                                 {
@@ -471,7 +471,7 @@
                         {
                             "name": "El País",
                             "web": "https://elpais.com",
-                            "logo": "https://graph.facebook.com/elpais/picture?width=200&height=200",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/el-pais-cfe2f3d0.png",
                             "epg_id": "",
                             "options": [
                                 {
@@ -540,7 +540,7 @@
                         {
                             "name": "Negocios TV",
                             "web": "https://www.negocios.com/directo",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Negocios%20TV.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/negocios-tv-2a643ce1.png",
                             "epg_id": "Negocios.TV.es",
                             "options": [
                                 {
@@ -558,7 +558,7 @@
                         {
                             "name": "El Confidencial",
                             "web": "https://www.elconfidencial.com/television/",
-                            "logo": "https://graph.facebook.com/elconfidencial/picture?width=200&height=200",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/el-confidencial-b2550444.png",
                             "epg_id": "",
                             "options": [
                                 {
@@ -759,7 +759,7 @@
                         {
                             "name": "FRANCE 24",
                             "web": "",
-                            "logo": "https://yt3.googleusercontent.com/ytc/AIdro_k9aU_SRhYAWJjQ6AO7uzQDZE5mb7gmv4synLrC7hEWGjE=s160-c-k-c0x00ffffff-no-rj",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/france-24-f5da785c.png",
                             "epg_id": "France.24.es",
                             "options": [
                                 {
@@ -832,7 +832,7 @@
                         {
                             "name": "Teledeporte",
                             "web": "https://www.rtve.es/play/videos/directo/tdp/",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Teledeporte.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/teledeporte-d6d1a091.png",
                             "epg_id": "Teledeporte.es",
                             "options": [
                                 {
@@ -859,7 +859,7 @@
                         {
                             "name": "GOL Play",
                             "web": "https://www.goltelevision.com/en-directo/gol_live",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/GOL.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/gol-play-a71a8422.png",
                             "epg_id": "GOL.PLAY.es",
                             "options": [
                                 {
@@ -876,7 +876,7 @@
                         {
                             "name": "Esport 3",
                             "web": "https://www.3cat.cat/3cat/directes/esport3/",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Esport%203.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/esport-3-9da8a33f.png",
                             "epg_id": "Esport.3.es",
                             "options": [
                                 {
@@ -955,7 +955,7 @@
                         {
                             "name": "Real Madrid TV",
                             "web": "https://www.realmadrid.com/real-madrid-tv",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Real%20Madrid%20TV.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/real-madrid-tv-0bf741ee.png",
                             "epg_id": "Real.Madrid.TV.es",
                             "options": [
                                 {
@@ -977,7 +977,7 @@
                         {
                             "name": "Barça TV",
                             "web": "https://www.fcbarcelona.es/es/culers",
-                            "logo": "https://graph.facebook.com/fcbarcelona/picture?width=200&height=200",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/barca-tv-07917a5c.png",
                             "epg_id": "",
                             "options": [],
                             "nivel": "1"
@@ -993,7 +993,7 @@
                         {
                             "name": "Betis TV",
                             "web": "https://www.realbetisbalompie.es/rtvbetis/directo-tv/",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Betis%20TV.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/betis-tv-1a744f15.png",
                             "epg_id": "BetisTV.es",
                             "options": [
                                 {
@@ -1076,7 +1076,7 @@
                                 },
                                 {
                                     "format": "stream",
-                                    "url": "https://player.twitch.tv/?channel=diariomarca&parent=play.teleonline.org"
+                                    "url": "https://player.twitch.tv/?channel=diariomarca&parent=teleonline.org"
                                 }
                             ],
                             "nivel": "2",
@@ -1289,7 +1289,7 @@
                         {
                             "name": "Boing",
                             "web": "https://www.mitele.es/directo/boing",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Boing.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/boing-35593c4e.png",
                             "epg_id": "Boing.es",
                             "options": [],
                             "catchup": {
@@ -1302,7 +1302,7 @@
                         {
                             "name": "Clan",
                             "web": "https://www.rtve.es/play/videos/directo/clan/",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Clan.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/clan-09dd39b9.png",
                             "epg_id": "Clan.TVE.es",
                             "options": [
                                 {
@@ -1328,7 +1328,7 @@
                         {
                             "name": "Kidz",
                             "web": "https://www.atresplayer.com/directos/canal-kidz/",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Kidz.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/kidz-9b928a7c.png",
                             "epg_id": "Kidz.TV",
                             "options": [],
                             "nivel": "1"
@@ -1349,7 +1349,7 @@
                         {
                             "name": "Pocoyó",
                             "web": "https://www.pocoyo.com",
-                            "logo": "https://graph.facebook.com/pocoyo/picture?width=200&height=200",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/pocoyo-8263c846.png",
                             "epg_id": "",
                             "options": [
                                 {
@@ -1445,7 +1445,7 @@
                         {
                             "name": "Nickelodeon",
                             "web": "https://www.youtube.com/@NickelodeonEnEspanol",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Nickelodeon.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/nickelodeon-4708cda9.png",
                             "epg_id": "",
                             "options": [
                                 {
@@ -1534,7 +1534,7 @@
                         {
                             "name": "flooxer",
                             "web": "https://www.atresplayer.com/directos/canal-flooxer/",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Flooxer.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/flooxer-6d0f23b4.png",
                             "epg_id": "Flooxer.TV",
                             "options": [],
                             "nivel": "1"
@@ -1574,7 +1574,7 @@
                         {
                             "name": "El Hormiguero",
                             "web": "https://www.atresplayer.com/directos/el-hormiguero/",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/El%20Hormiguero.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/el-hormiguero-d6c43878.png",
                             "epg_id": "A3P_Hormiguero.TV",
                             "options": [],
                             "nivel": "1"
@@ -1582,7 +1582,7 @@
                         {
                             "name": "El club de la comedia",
                             "web": "https://www.atresplayer.com/directos/el-club-de-la-comedia/",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/El%20club%20de%20la%20comedia.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/el-club-de-la-comedia-5f6d8e4d.png",
                             "epg_id": "A3P_ClubComedia.TV",
                             "options": [],
                             "nivel": "1"
@@ -1590,7 +1590,7 @@
                         {
                             "name": "Equipo de investigación",
                             "web": "https://www.atresplayer.com/directos/equipo-de-investigacion/",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Equipo%20de%20investigaci%C3%B3n.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/equipo-de-investigacion-3a2c9c80.png",
                             "epg_id": "A3P_EqInvestigacion.TV",
                             "options": [],
                             "nivel": "1"
@@ -1598,7 +1598,7 @@
                         {
                             "name": "Aquí no hay quién viva",
                             "web": "https://www.atresplayer.com/directos/aqui-no-hay-quien-viva/",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Aqu%C3%AD%20no%20hay%20qui%C3%A9n%20viva.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/aqui-no-hay-quien-viva-557ffe92.png",
                             "epg_id": "A3P_AquiNoHayQ.TV",
                             "options": [],
                             "nivel": "1"
@@ -1728,6 +1728,19 @@
                             ],
                             "nivel": "1"
                         },
+{
+                            "name": "GH 24h 1",
+                            "web": "https://www.mediasetinfinity.es/directo/gh-24h-1/",
+                            "logo": "https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/by%3A854ec626-66b7-4cb9-a144-a19168dafe31%2FProperty-1-GHVIP-1.png/single/0/0?r=290602677",
+                            "epg_id": "GH24H1.TV",
+                            "options": [
+                                {
+                                    "format": "stream",
+                                    "url": "https://www.mediasetinfinity.es/directo/gh-24h-1/"
+                                }
+                            ],
+                            "nivel": "1"
+                        },
                         {
                             "name": "Infinity Top Series",
                             "web": "https://www.mediasetinfinity.es/directo/mitele-top-series/",
@@ -1744,7 +1757,7 @@
                         {
                             "name": "Mitele Comedia",
                             "web": "https://www.mitele.es/directo/mitele-comedia/",
-                            "logo": "https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/aHR0cHM6Ly9kYW0uY2xvdWQubWVkaWFzZXQubmV0L20vNmFhMmMyNDRhYTUzMmEyNS9vcmlnaW5hbC9DaGFubmVsLWxvZ29fSW5maW5pdHktQ29tZWRpYS5wbmc/single/200/200?r=",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/mitele-comedia-ce7bab1d.png",
                             "epg_id": "Mitele_Comedia.TV",
                             "options": [],
                             "nivel": "1"
@@ -1752,7 +1765,7 @@
                         {
                             "name": "Mitele Viajes",
                             "web": "https://www.mitele.es/directo/mitele-viajes/",
-                            "logo": "https://scontent-mad2-1.xx.fbcdn.net/v/t39.30808-6/509622309_1129470622546606_5083111900110931128_n.jpg",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/mitele-viajes-bdd2ac0b.png",
                             "epg_id": "Mitele_Viajes.TV",
                             "options": [],
                             "nivel": "1"
@@ -1760,7 +1773,7 @@
                         {
                             "name": "Mitele En la Calle",
                             "web": "https://www.mitele.es/directo/mitele-en-la-calle/",
-                            "logo": "https://scontent-mad2-1.xx.fbcdn.net/v/t39.30808-6/509622309_1129470622546606_5083111900110931128_n.jpg",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/mitele-en-la-calle-844f2f38.png",
                             "epg_id": "Mitele_Calle.TV",
                             "options": [],
                             "nivel": "1"
@@ -1768,7 +1781,7 @@
                         {
                             "name": "Mitele Top Series",
                             "web": "https://www.mitele.es/directo/mitele-top-series/",
-                            "logo": "https://scontent-mad2-1.xx.fbcdn.net/v/t39.30808-6/509622309_1129470622546606_5083111900110931128_n.jpg",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/mitele-top-series-7e01dcaa.png",
                             "epg_id": "Mitele_Series.TV",
                             "options": [],
                             "nivel": "1"
@@ -1796,7 +1809,7 @@
                         {
                             "name": "Canal Parlamento",
                             "web": "https://www.congreso.es/actualidad/canal-parlamento",
-                            "logo": "https://graph.facebook.com/CongresodelosDiputados/picture?width=200&height=200",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/canal-parlamento-39ad4c32.png",
                             "epg_id": "",
                             "options": [
                                 {
@@ -2064,7 +2077,7 @@
                         {
                             "name": "Canal Sur Andalucía",
                             "web": "https://www.canalsurmas.es/videos/131772-canal-sur-andalucia",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Canal%20Sur%20Andaluc%C3%ADa.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/canal-sur-andalucia-f252fc8d.png",
                             "epg_id": "Canal.Sur.Andalucía.es",
                             "options": [
                                 {
@@ -2142,7 +2155,7 @@
                         {
                             "name": "7TV Andalucía",
                             "web": "https://www.7tvandalucia.es/video/andalucia/directo/20250718114601000917.html",
-                            "logo": "https://graph.facebook.com/7TelevisionAndalucia/picture?width=200&height=200",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/7tv-andalucia-cc683df6.png",
                             "epg_id": "7TV.Andalucía.es",
                             "options": [
                                 {
@@ -2252,7 +2265,7 @@
                         {
                             "name": "PTV Málaga",
                             "web": "https://ptvtelecom.com/canales/malaga.html",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/PTV%20M%C3%A1laga.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/ptv-malaga-fc37798c.png",
                             "epg_id": "",
                             "options": [
                                 {
@@ -2454,7 +2467,7 @@
                         {
                             "name": "Onda Algeciras TV",
                             "web": "https://ondaalgecirastv.com/en-directo/",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Onda%20Algeciras%20TV.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/onda-algeciras-tv-0092f808.png",
                             "epg_id": "Onda.Algeciras.TV.es",
                             "options": [
                                 {
@@ -2535,7 +2548,7 @@
                         {
                             "name": "PTV Linares",
                             "web": "https://www.ptvtelecom.com/canales/linares.html",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/PTV%20Linares.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/ptv-linares-81b6a0c3.png",
                             "epg_id": "PTV Linares.TV",
                             "options": [
                                 {
@@ -2557,7 +2570,7 @@
                                 },
                                 {
                                     "format": "stream",
-                                    "url": "https://player.twitch.tv/?channel=telecija&parent=play.teleonline.org"
+                                    "url": "https://player.twitch.tv/?channel=telecija&parent=teleonline.org"
                                 }
                             ],
                             "nivel": "2",
@@ -2632,7 +2645,7 @@
                                 },
                                 {
                                     "format": "stream",
-                                    "url": "https://player.twitch.tv/?channel=telequivir&parent=play.teleonline.org"
+                                    "url": "https://player.twitch.tv/?channel=telequivir&parent=teleonline.org"
                                 }
                             ],
                             "nivel": "2",
@@ -2849,7 +2862,7 @@
                         {
                             "name": "PTV Granada",
                             "web": "https://ptvtelecom.com/canales/granada.html",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/PTV%20Granada.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/ptv-granada-a600642c.png",
                             "epg_id": "",
                             "options": [
                                 {
@@ -2875,7 +2888,7 @@
                         {
                             "name": "PTV Sevilla",
                             "web": "https://ptvtelecom.com/canales/sevilla.html",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/PTV%20Sevilla.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/ptv-sevilla-a0161617.png",
                             "epg_id": "",
                             "options": [
                                 {
@@ -2888,7 +2901,7 @@
                         {
                             "name": "PTV Córdoba",
                             "web": "https://ptvtelecom.com/canales/cordoba.html",
-                            "logo": "https://graph.facebook.com/PTVCOR/picture?width=200&height=200",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/ptv-cordoba-9a9a40e9.png",
                             "epg_id": "",
                             "options": [
                                 {
@@ -2967,7 +2980,7 @@
                         {
                             "name": "PTV Almería",
                             "web": "https://ptvtelecom.com/canales/almeria.html",
-                            "logo": "https://yt3.googleusercontent.com/PDOf4LiwkcUqCc9PAjNSKI2pvnM0_W-SWKYdXXW8ToLLYglYJdMaOXph0moriZoUZg-IwcWMOQ=s160-c-k-c0x00ffffff-no-rj",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/ptv-almeria-8477bbd3.png",
                             "epg_id": "",
                             "options": [
                                 {
@@ -3076,7 +3089,7 @@
                         {
                             "name": "Huelva Television",
                             "web": "https://alacarta.huelvatv.com",
-                            "logo": "https://graph.facebook.com/HuelvaTelevision/picture?width=200&height=200",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/huelva-television-44ca7f28.png",
                             "epg_id": "HuelvaTelevision.TV",
                             "options": [
                                 {
@@ -3089,7 +3102,7 @@
                         {
                             "name": "7TV Sevilla",
                             "web": "https://www.7tvandalucia.es/video/sevilla/sevilla-7tv-directo/20250723144948001214.html",
-                            "logo": "https://graph.facebook.com/7TelevisionAndalucia/picture?width=200&height=200",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/7tv-sevilla-a0161617.png",
                             "epg_id": "7Sevilla.TV",
                             "options": [
                                 {
@@ -3102,7 +3115,7 @@
                         {
                             "name": "7TV Almería",
                             "web": "https://www.7tvandalucia.es/video/almeria/almeria-7tv-directo/20250723091305001107.html",
-                            "logo": "https://graph.facebook.com/7TelevisionAndalucia/picture?width=200&height=200",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/7tv-almeria-8477bbd3.png",
                             "epg_id": "7Almeria.TV",
                             "options": [
                                 {
@@ -3128,7 +3141,7 @@
                         {
                             "name": "7TV Cordoba",
                             "web": "https://www.7tvandalucia.es/video/cordoba/cordoba-7tv-directo/20250723094526001122.html",
-                            "logo": "https://graph.facebook.com/7TelevisionAndalucia/picture?width=200&height=200",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/7tv-cordoba-9a9a40e9.png",
                             "epg_id": "7Cordoba.TV",
                             "options": [
                                 {
@@ -3141,7 +3154,7 @@
                         {
                             "name": "7TV Granada",
                             "web": "https://www.7tvandalucia.es/video/granada/granada-7tv-directo/20250723120311001147.html",
-                            "logo": "https://graph.facebook.com/7TelevisionAndalucia/picture?width=200&height=200",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/7tv-granada-a600642c.png",
                             "epg_id": "7Granada.TV",
                             "options": [
                                 {
@@ -3167,7 +3180,7 @@
                         {
                             "name": "7TV Málaga",
                             "web": "https://www.7tvandalucia.es/video/granada/granada-7tv-directo/20250723140142001188.html",
-                            "logo": "https://graph.facebook.com/7TelevisionAndalucia/picture?width=200&height=200",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/7tv-malaga-fc37798c.png",
                             "epg_id": "7Malaga.TV",
                             "options": [
                                 {
@@ -3271,7 +3284,7 @@
                         {
                             "name": "TV Canaria",
                             "web": "https://www.canariasplay.es/videos/314784-rtvc-en-directo",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/TV%20Canaria.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/tv-canaria-7a846cdc.png",
                             "epg_id": "TelevisiónCanaria.es",
                             "options": [
                                 {
@@ -3303,7 +3316,7 @@
                         {
                             "name": "La 1 Canarias",
                             "web": "https://www.rtve.es/play/videos/directo/tve-canarias/",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/La%201%20Canarias.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/la-1-canarias-3960fc6f.png",
                             "epg_id": "La.1.Canarias.es",
                             "options": [
                                 {
@@ -3321,7 +3334,7 @@
                         {
                             "name": "La 2 Canarias",
                             "web": "https://www.rtve.es/play/videos/directo/tve-canarias/la-2-can/",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/La%202%20Canarias.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/la-2-canarias-d537bf61.png",
                             "epg_id": "La.2.Canarias.es",
                             "options": [
                                 {
@@ -3357,7 +3370,7 @@
                         {
                             "name": "Mírame TV",
                             "web": "https://mirametv.com",
-                            "logo": "https://graph.facebook.com/mirametvcom/picture?width=200&height=200",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/mirame-tv-3fdbc2ce.png",
                             "epg_id": "Mírame.TV.es",
                             "options": [
                                 {
@@ -3374,7 +3387,7 @@
                         {
                             "name": "Canal 4 Tenerife",
                             "web": "https://www.canal4tenerife.tv/directo/",
-                            "logo": "https://graph.facebook.com/CANAL4TENERIFE/picture?width=200&height=200",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/canal-4-tenerife-4555cc20.png",
                             "epg_id": "",
                             "options": [
                                 {
@@ -3492,7 +3505,7 @@
                         {
                             "name": "Televisión Canaria",
                             "web": "https://www.canariasplay.es/videos/314784-rtvc-en-directo",
-                            "logo": "https://graph.facebook.com/RadioTelevisionCanaria/picture?width=200&height=200",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/television-canaria-7a846cdc.png",
                             "epg_id": "TelevisiónCanaria.es",
                             "options": [
                                 {
@@ -3682,7 +3695,7 @@
                         {
                             "name": "Imás TV",
                             "web": "https://imastv.es/directo-tv/",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Im%C3%A1s%20TV.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/imas-tv-7110c681.png",
                             "epg_id": "",
                             "options": [
                                 {
@@ -3789,7 +3802,7 @@
                         {
                             "name": "La 8 Avila",
                             "web": "https://www.cyltvplay.es/player/8ff2818d-60f4-43dd-a76f-7e43644e51d/la8av/la-8-avila",
-                            "logo": "https://pbs.twimg.com/profile_images/1364545643319087104/7qp4nrtS_200x200.jpg",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/la-8-avila-061fe7d0.png",
                             "epg_id": "8Avila.TV",
                             "options": [],
                             "nivel": "1"
@@ -3797,7 +3810,7 @@
                         {
                             "name": "La 8 Bierzo",
                             "web": "https://www.cyltvplay.es/player/f10db0a9-9d70-4c22-a331-54f18e37a50/la8bi/la-8-bierzo",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/La%208%20Bierzo.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/la-8-bierzo-35d0c7fd.png",
                             "epg_id": "8Bierzo.TV",
                             "options": [],
                             "nivel": "1"
@@ -3805,7 +3818,7 @@
                         {
                             "name": "La 8 Burgos",
                             "web": "https://www.cyltvplay.es/player/f6b3c206-798e-4ef9-aad7-beb4c0369b0/la8bu/la-8-burgos",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/La%208%20Burgos.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/la-8-burgos-71cb6c13.png",
                             "epg_id": "La.8.Burgos.es",
                             "options": [],
                             "nivel": "1"
@@ -3813,7 +3826,7 @@
                         {
                             "name": "La 8 Leon",
                             "web": "https://www.cyltvplay.es/player/9981645e-51e3-4959-90ac-8e73efcfd15/la8le/la-8-leon",
-                            "logo": "https://pbs.twimg.com/profile_images/1367754156711288839/c01QAS89_200x200.jpg",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/la-8-leon-309c5621.png",
                             "epg_id": "8Leon.TV",
                             "options": [],
                             "nivel": "1"
@@ -3821,7 +3834,7 @@
                         {
                             "name": "La 8 Palencia",
                             "web": "https://www.cyltvplay.es/player/873e0dae-6224-4e3a-8c60-acf7b56e2cc/la8pa/la-8-palencia",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/La%208%20Palencia.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/la-8-palencia-c0e6d3c4.png",
                             "epg_id": "8Palencia.TV",
                             "options": [],
                             "nivel": "1"
@@ -3829,7 +3842,7 @@
                         {
                             "name": "La 8 Salamanca",
                             "web": "https://www.cyltvplay.es/player/4b93450f-34f7-4301-9dc1-d43b076f117/la8sa/la-8-salamanca",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/La%208%20Salamanca.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/la-8-salamanca-0da10ca2.png",
                             "epg_id": "8Salamanca.TV",
                             "options": [],
                             "nivel": "1"
@@ -3837,7 +3850,7 @@
                         {
                             "name": "La 8 Segovia",
                             "web": "https://www.cyltvplay.es/player/cd2029ac-aea3-4f48-accf-14caed70a33/la8se/la-8-segovia",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/La%208%20Segovia.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/la-8-segovia-1ed3194c.png",
                             "epg_id": "8Segovia",
                             "options": [],
                             "nivel": "1"
@@ -3845,7 +3858,7 @@
                         {
                             "name": "La 8 Soria",
                             "web": "https://www.cyltvplay.es/player/36864735-715b-4d21-b934-242d3ace2e4/la8so/la-8-soria",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/La%208%20Soria.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/la-8-soria-51dd0148.png",
                             "epg_id": "8Soria.TV",
                             "options": [],
                             "nivel": "1"
@@ -3853,7 +3866,7 @@
                         {
                             "name": "La 8 Valladolid",
                             "web": "https://www.cyltvplay.es/player/6e84baf4-1546-4572-9df7-347120782b4/la8va/la-8-valladolid",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/La%208%20Valladolid.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/la-8-valladolid-ba91b196.png",
                             "epg_id": "8Valladolid.TV",
                             "options": [],
                             "nivel": "1"
@@ -3861,7 +3874,7 @@
                         {
                             "name": "La 8 Zamora",
                             "web": "https://www.cyltvplay.es/player/e176f0c7-3c25-4892-98be-98fea180e8e/la8za/la-8-zamora",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/La%208%20Zamora.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/la-8-zamora-e06c4940.png",
                             "epg_id": "8Zamora.TV",
                             "options": [],
                             "nivel": "1"
@@ -3948,7 +3961,7 @@
                         {
                             "name": "TV3",
                             "web": "https://www.3cat.cat/3cat/directes/tv3/",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/TV3.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/tv3-1aa0453e.png",
                             "epg_id": "TV3.es",
                             "options": [
                                 {
@@ -3961,7 +3974,7 @@
                         {
                             "name": "324",
                             "web": "https://www.3cat.cat/3cat/directes/3catinfo-tv/",
-                            "logo": "https://files.mastodon.online/accounts/avatars/109/910/059/776/228/101/original/ec757da97e3ccf98.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/324-eae93e18.png",
                             "epg_id": "324.es",
                             "options": [
                                 {
@@ -3991,7 +4004,7 @@
                         {
                             "name": "SX3",
                             "web": "https://www.3cat.cat/3cat/directes/sx3/",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/SX3.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/sx3-1e671c9c.png",
                             "epg_id": "SX3.es",
                             "options": [
                                 {
@@ -4085,7 +4098,7 @@
                         {
                             "name": "La 1 Catalunya",
                             "web": "https://www.rtve.es/play/videos/directo/tve-catalunya/",
-                            "logo": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Rtvecatalunya_color_cuadrado.jpg",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/la-1-catalunya-b8b1a89c.png",
                             "epg_id": "La.1.Catalunya.es",
                             "options": [
                                 {
@@ -4107,7 +4120,7 @@
                         {
                             "name": "La 2 Catalunya",
                             "web": "https://www.rtve.es/play/videos/directo/tve-catalunya/la-2-cat/",
-                            "logo": "https://graph.facebook.com/la2detve/picture?width=200&height=200",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/la-2-catalunya-d96e5fbf.png",
                             "epg_id": "La.2.Catalunya.es",
                             "options": [
                                 {
@@ -4147,7 +4160,7 @@
                         {
                             "name": "Bon Dia TV",
                             "web": "https://www.3cat.cat/bondiatv/",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Bon%20Dia%20TV.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/bon-dia-tv-3155e7e4.png",
                             "epg_id": "Bon.Dia.TV.es",
                             "options": [
                                 {
@@ -4160,7 +4173,7 @@
                         {
                             "name": "Canal Parlament",
                             "web": "https://parlament.cat/ext/f?p=700:1",
-                            "logo": "https://graph.facebook.com/parlamentcat/picture?width=200&height=200",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/canal-parlament-39ad4c32.png",
                             "epg_id": "",
                             "options": [],
                             "nivel": "1"
@@ -4168,7 +4181,7 @@
                         {
                             "name": "betevé",
                             "web": "https://beteve.cat/en-directe/",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Betev%C3%A9.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/beteve-fcd128a7.png",
                             "epg_id": "betevé.es",
                             "options": [
                                 {
@@ -4185,7 +4198,7 @@
                         {
                             "name": "Canal 4 Televisió",
                             "web": "https://www.grup4.com/?page_id=14505",
-                            "logo": "https://graph.facebook.com/GRUP4COM/picture?width=200&height=200",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/canal-4-televisio-dbd37d55.png",
                             "epg_id": "",
                             "options": [
                                 {
@@ -4580,7 +4593,7 @@
                         {
                             "name": "Pirineus TV",
                             "web": "https://www.pirineustv.cat",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Pirineus%20TV.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/pirineus-tv-18f2506a.png",
                             "epg_id": "",
                             "options": [
                                 {
@@ -4711,7 +4724,7 @@
                         {
                             "name": "3CatInfo",
                             "web": "https://www.3cat.cat/3cat/directes/3catinfo-tv/",
-                            "logo": "https://www.3cat.cat/_resources/logos/3catinfo_W.svg",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/3catinfo-11ec8164.png",
                             "epg_id": "324.es",
                             "options": [
                                 {
@@ -4847,7 +4860,7 @@
                         {
                             "name": "Ceuta TV",
                             "web": "https://www.ceutatv.com/estaticas/ceuta-tv-en-directo.html",
-                            "logo": "https://graph.facebook.com/CeutaTV/picture?width=200&height=200",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/ceuta-tv-7b423436.png",
                             "epg_id": "",
                             "options": [],
                             "nivel": "1"
@@ -4889,7 +4902,7 @@
                         {
                             "name": "Telemadrid",
                             "web": "https://www.tlmad.es/pages/live/telemadrid",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Telemadrid.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/telemadrid-d02a8516.png",
                             "epg_id": "Telemadrid.es",
                             "options": [
                                 {
@@ -4918,7 +4931,7 @@
                         {
                             "name": "LaOtra",
                             "web": "https://www.tlmad.es/pages/live/laotra",
-                            "logo": "https://pbs.twimg.com/profile_images/1279727978268839938/jSZUiboT_200x200.jpg",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/laotra-9ef3bfee.png",
                             "epg_id": "La.Otra.es",
                             "options": [
                                 {
@@ -4961,7 +4974,7 @@
                         {
                             "name": "Distrito TV",
                             "web": "https://distritotv.es",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Distrito%20TV.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/distrito-tv-5f6e9bdf.png",
                             "epg_id": "Distrito.TV.es",
                             "options": [
                                 {
@@ -5012,7 +5025,7 @@
                         {
                             "name": "EsTuTele",
                             "web": "https://estutele.com",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/EsTuTele.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/estutele-e0dce469.png",
                             "epg_id": "",
                             "options": [
                                 {
@@ -5038,7 +5051,7 @@
                         {
                             "name": "Canal Red",
                             "web": "https://canalred.tv",
-                            "logo": "https://graph.facebook.com/canalredtelevision/picture?width=200&height=200",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/canal-red-13846d1b.png",
                             "epg_id": "",
                             "options": [
                                 {
@@ -5067,7 +5080,7 @@
                         {
                             "name": "Telemadrid INT",
                             "web": "",
-                            "logo": "https://graph.facebook.com/telemadrid/picture?width=200&height=200",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/telemadrid-int-ee2c9075.png",
                             "epg_id": "Telemadrid.Internacional.es",
                             "options": [
                                 {
@@ -5085,7 +5098,7 @@
                         {
                             "name": "Navarra TV",
                             "web": "https://www.navarratelevision.es/Directo",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Navarra%20TV.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/navarra-tv-1bb8298b.png",
                             "epg_id": "Navarra.Televisión.es",
                             "options": [
                                 {
@@ -5140,7 +5153,7 @@
                         {
                             "name": "À Punt",
                             "web": "https://www.apuntmedia.es/directe/directe-tv_136_1392524.html",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/%C3%80%20Punt.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/a-punt-96173dff.png",
                             "epg_id": "À.Punt.es",
                             "options": [
                                 {
@@ -5153,7 +5166,7 @@
                         {
                             "name": "7 TeleValencia",
                             "web": "https://7televalencia.com/directo-7televalencia/",
-                            "logo": "https://pbs.twimg.com/profile_images/1876660632478437376/rbEqYeqC_400x400.jpg",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/7-televalencia-89ffef3b.png",
                             "epg_id": "",
                             "options": [
                                 {
@@ -5187,7 +5200,7 @@
                         {
                             "name": "TeleElx",
                             "web": "https://teleelx.es/directo/",
-                            "logo": "https://graph.facebook.com/teleelx/picture?width=200&height=200",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/teleelx-ac88bb1a.png",
                             "epg_id": "Tele.Elx.es",
                             "options": [
                                 {
@@ -5252,7 +5265,7 @@
                         {
                             "name": "TV Castelló",
                             "web": "https://tvcs.tv/en-directe/",
-                            "logo": "https://graph.facebook.com/TelevisiondeCastellon/picture?width=200&height=200",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/tv-castello-213aebab.png",
                             "epg_id": "",
                             "options": [
                                 {
@@ -5295,12 +5308,12 @@
                         {
                             "name": "Levante TV",
                             "web": "https://www.levante-emv.com/videos/levante-tv",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Levante%20TV.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/levante-tv-f5455030.png",
                             "epg_id": "",
                             "options": [
                                 {
                                     "format": "stream",
-                                    "url": "https://player.twitch.tv/?channel=levante_tv&parent=play.teleonline.org"
+                                    "url": "https://player.twitch.tv/?channel=levante_tv&parent=teleonline.org"
                                 }
                             ],
                             "nivel": "2",
@@ -5354,12 +5367,12 @@
                         {
                             "name": "Información TV",
                             "web": "https://www.informacion.es/videos/informaciontv/",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Informaci%C3%B3n%20TV.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/informacion-tv-e7662a69.png",
                             "epg_id": "",
                             "options": [
                                 {
                                     "format": "stream",
-                                    "url": "https://player.twitch.tv/?channel=informaciontv&parent=play.teleonline.org"
+                                    "url": "https://player.twitch.tv/?channel=informaciontv&parent=teleonline.org"
                                 }
                             ],
                             "nivel": "2",
@@ -5387,7 +5400,7 @@
                         {
                             "name": "Elche 7 TV",
                             "web": "https://elche7tv.es/tv-en-directo/",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Elche%207%20TV.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/elche-7-tv-62c812e0.png",
                             "epg_id": "",
                             "options": [
                                 {
@@ -5418,7 +5431,7 @@
                             "options": [
                                 {
                                     "format": "stream",
-                                    "url": "https://player.twitch.tv/?channel=teve4televisio&parent=play.teleonline.org"
+                                    "url": "https://player.twitch.tv/?channel=teve4televisio&parent=teleonline.org"
                                 }
                             ],
                             "nivel": "2",
@@ -5499,7 +5512,7 @@
                             "options": [
                                 {
                                     "format": "stream",
-                                    "url": "https://player.twitch.tv/?channel=radiobocairent&parent=play.teleonline.org"
+                                    "url": "https://player.twitch.tv/?channel=radiobocairent&parent=teleonline.org"
                                 }
                             ],
                             "nivel": "2",
@@ -5583,7 +5596,7 @@
                             "options": [
                                 {
                                     "format": "stream",
-                                    "url": "https://player.twitch.tv/?channel=engueratv&parent=play.teleonline.org"
+                                    "url": "https://player.twitch.tv/?channel=engueratv&parent=teleonline.org"
                                 }
                             ],
                             "nivel": "2",
@@ -5664,7 +5677,7 @@
                         {
                             "name": "Canal Extremadura",
                             "web": "https://www.canalextremadura.app/videos/182630-canal-video-24h",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Canal%20Extremadura.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/canal-extremadura-873a403b.png",
                             "epg_id": "Canal.Extremadura.TV.es",
                             "options": [
                                 {
@@ -5682,7 +5695,7 @@
                             "options": [
                                 {
                                     "format": "stream",
-                                    "url": "https://player.twitch.tv/?channel=tvextremena&parent=play.teleonline.org"
+                                    "url": "https://player.twitch.tv/?channel=tvextremena&parent=teleonline.org"
                                 }
                             ],
                             "nivel": "2",
@@ -5769,7 +5782,7 @@
                         {
                             "name": "TVG",
                             "web": "https://www.agalega.gal/videos/76475-tvg",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/TVG.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/tvg-917f1e45.png",
                             "epg_id": "TVG.es",
                             "options": [
                                 {
@@ -5782,7 +5795,7 @@
                         {
                             "name": "TVG 2",
                             "web": "https://www.agalega.gal/videos/77550-tv-g2",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/TVG2.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/tvg-2-d3479194.png",
                             "epg_id": "tvG2.es",
                             "options": [
                                 {
@@ -5847,7 +5860,7 @@
                         {
                             "name": "TVG Eventos",
                             "web": "https://www.agalega.gal/videos/category/11998-directos",
-                            "logo": "https://graph.facebook.com/CRTVG/picture?width=200&height=200",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/tvg-eventos-a9cf1cc1.png",
                             "epg_id": "",
                             "options": [
                                 {
@@ -5898,7 +5911,7 @@
                         {
                             "name": "TeleVigo",
                             "web": "https://www.televigo.com",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/TELEVIGO.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/televigo-10acb44f.png",
                             "epg_id": "",
                             "options": [
                                 {
@@ -5911,7 +5924,7 @@
                         {
                             "name": "Telemiño",
                             "web": "https://www.laregion.es/teleminho/",
-                            "logo": "https://graph.facebook.com/teleminho/picture?width=200&height=200",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/telemino-e71b0a7e.png",
                             "epg_id": "",
                             "options": [
                                 {
@@ -5929,7 +5942,7 @@
                             "options": [
                                 {
                                     "format": "stream",
-                                    "url": "https://player.twitch.tv/?channel=hermestelevisionvigo&parent=play.teleonline.org"
+                                    "url": "https://player.twitch.tv/?channel=hermestelevisionvigo&parent=teleonline.org"
                                 }
                             ],
                             "nivel": "2",
@@ -5987,7 +6000,7 @@
                         {
                             "name": "IB3 Global",
                             "web": "https://ib3.org/directe",
-                            "logo": "https://graph.facebook.com/IB3org/picture?width=200&height=200",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/ib3-global-604d8b5b.png",
                             "epg_id": "IB3.Global.es",
                             "options": [
                                 {
@@ -6016,7 +6029,7 @@
                         {
                             "name": "Canal 4 Televisió",
                             "web": "https://www.grup4.com/?page_id=14505",
-                            "logo": "https://graph.facebook.com/GRUP4COM/picture?width=200&height=200",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/canal-4-televisio-dbd37d55.png",
                             "epg_id": "",
                             "options": [
                                 {
@@ -6077,7 +6090,7 @@
                         {
                             "name": "TV Rioja",
                             "web": "https://www.larioja.com/tvr/directo-20210408161442-nt.html",
-                            "logo": "https://graph.facebook.com/tvrtelevision/picture?width=200&height=200",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/tv-rioja-ef58916b.png",
                             "epg_id": "TVR.TV",
                             "options": [
                                 {
@@ -6172,7 +6185,7 @@
                         {
                             "name": "ETB 1",
                             "web": "https://etbon.eus/ch/etb-1",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/etb1.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/etb-1-2bf6ea5e.png",
                             "epg_id": "ETB1.es",
                             "options": [
                                 {
@@ -6185,7 +6198,7 @@
                         {
                             "name": "ETB 2",
                             "web": "https://etbon.eus/ch/etb-2",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/etb2.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/etb-2-71e931a1.png",
                             "epg_id": "ETB2.es",
                             "options": [
                                 {
@@ -6354,7 +6367,7 @@
                         {
                             "name": "ETB1 ON",
                             "web": "https://etbon.eus/ch/etb-1on",
-                            "logo": "https://cdnstorage.primeran.eus/directus/eitb/ed567d1d-d540-44a7-ae94-77e73f22e293.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/etb1-on-f483c831.png",
                             "epg_id": "ETB1.ON.es",
                             "options": [
                                 {
@@ -6367,7 +6380,7 @@
                         {
                             "name": "ETB2 ON",
                             "web": "https://etbon.eus/ch/etb-2on",
-                            "logo": "https://cdnstorage.primeran.eus/directus/eitb/4094ae91-ca1e-474e-b2fc-df4f9ff164ee.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/etb2-on-fc12cb2c.png",
                             "epg_id": "ETB2.ON.es",
                             "options": [
                                 {
@@ -6576,7 +6589,7 @@
                         {
                             "name": "EITB Basque",
                             "web": "https://www.eitb.eus/es/television/eitb-basque/",
-                            "logo": "https://graph.facebook.com/eitb/picture?width=200&height=200",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/eitb-basque-4913f268.png",
                             "epg_id": "EITB.BASQUE.es",
                             "options": [
                                 {
@@ -6602,7 +6615,7 @@
                         {
                             "name": "Telemadrid Internacional",
                             "web": "https://www.tlmad.es/pages/live/internacional",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Telemadrid%20Internacional.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/telemadrid-internacional-2d9b2dd9.png",
                             "epg_id": "Telemadrid.Internacional.es",
                             "options": [
                                 {
@@ -6720,7 +6733,7 @@
                         {
                             "name": "STAR RTVE",
                             "web": "",
-                            "logo": "https://graph.facebook.com/STARTVEInternacional/picture?width=200&height=200",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/star-rtve-1ca02041.png",
                             "epg_id": "STARHD.TV",
                             "options": [
                                 {
@@ -6746,7 +6759,7 @@
                         {
                             "name": "TVG Europa",
                             "web": "https://agalega.gal/videos/76475-tvg",
-                            "logo": "https://graph.facebook.com/CRTVG/picture?width=200&height=200",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/tvg-europa-6a7503c5.png",
                             "epg_id": "TVG.Europa.es",
                             "options": [
                                 {
@@ -6798,7 +6811,7 @@
                         {
                             "name": "ATV Andorra",
                             "web": "https://www.rtva.ad/en-directe/atv",
-                            "logo": "https://graph.facebook.com/rtva.andorra/picture?width=200&height=200",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/atv-andorra-b5c34d0e.png",
                             "epg_id": "Andorra.Televisió.es",
                             "options": [
                                 {
@@ -7568,7 +7581,7 @@
                         {
                             "name": "Bloomberg Europe",
                             "web": "https://www.bloomberg.com/live/europe",
-                            "logo": "https://pbs.twimg.com/profile_images/991792042094354432/DG1Ruupb_200x200.jpg",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/bloomberg-europe-f8e8e6e9.png",
                             "epg_id": "Bloom.TV",
                             "options": [
                                 {
@@ -9813,7 +9826,7 @@
                         {
                             "name": "CGTN Documentary",
                             "web": "https://www.cgtn.com/channel/documentary",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/CGTN%20Documentary.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/cgtn-documentary-5f50ab41.png",
                             "epg_id": "CGTNDoc.TV",
                             "options": [
                                 {
@@ -10569,7 +10582,7 @@
                         {
                             "name": "Anime Vision",
                             "web": "https://www.selecta-vision.com/",
-                            "logo": "https://teleonline.org/wp-content/uploads/2025/09/pUpKznl.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/anime-vision-c21354ea.png",
                             "options": [
                                 {
                                     "format": "m3u8",
@@ -10578,6 +10591,14 @@
                             ],
                             "epg_id": "",
                             "nivel": "1"
+                        },
+                        {
+                            "name": "Anime Vision Classics",
+                            "web": "",
+                            "logo": "https://teleonline.org/wp-content/uploads/2025/09/aYptdKX.png",
+                            "nivel": "1",
+                            "options": [],
+                            "extra_info": []
                         }
                     ]
                 }
@@ -10673,7 +10694,7 @@
                         {
                             "name": "Fashion TV",
                             "web": "https://www.fashiontv.com/live",
-                            "logo": "https://graph.facebook.com/FTV/picture?width=200&height=200",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/fashion-tv-500057c4.png",
                             "epg_id": "",
                             "options": [
                                 {
@@ -10811,7 +10832,7 @@
                         {
                             "name": "Red Bull TV",
                             "web": "https://www.redbull.tv/en/epg",
-                            "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Red%20Bull%20TV.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/red-bull-tv-07b4d0cf.png",
                             "epg_id": "",
                             "options": [
                                 {
@@ -10824,7 +10845,7 @@
                         {
                             "name": "Motorsport.tv",
                             "web": "https://motorsport.tv/motorsporttv/video/motorsporttv-fast/175854",
-                            "logo": "https://graph.facebook.com/Motorsport.tvUK/picture?width=200&height=200",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/motorsport-tv-033a05f7.png",
                             "epg_id": "",
                             "options": [
                                 {
@@ -11745,7 +11766,7 @@
                         {
                             "name": "SOL Música",
                             "web": "https://amcchannels.es/sol-musica",
-                            "logo": "https://graph.facebook.com/solmusica/picture?width=200&height=200",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/sol-musica-713d046f.png",
                             "epg_id": "SOL.Música.es",
                             "options": [
                                 {
@@ -11966,7 +11987,7 @@
                         {
                             "name": "TBN España",
                             "web": "https://xn--tbnespaa-j3a.es",
-                            "logo": "https://graph.facebook.com/TBNEspana/picture?width=200&height=200",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/tbn-espana-98b57531.png",
                             "epg_id": "",
                             "options": [
                                 {
@@ -12165,7 +12186,7 @@
                             "options": [
                                 {
                                     "format": "stream",
-                                    "url": "https://player.twitch.tv/?channel=ibai&parent=play.teleonline.org"
+                                    "url": "https://player.twitch.tv/?channel=ibai&parent=teleonline.org"
                                 },
                                 {
                                     "format": "youtube",
@@ -12185,7 +12206,7 @@
                             "options": [
                                 {
                                     "format": "stream",
-                                    "url": "https://player.twitch.tv/?channel=auronplay&parent=play.teleonline.org"
+                                    "url": "https://player.twitch.tv/?channel=auronplay&parent=teleonline.org"
                                 },
                                 {
                                     "format": "youtube",
@@ -12205,7 +12226,7 @@
                             "options": [
                                 {
                                     "format": "stream",
-                                    "url": "https://player.twitch.tv/?channel=thegrefg&parent=play.teleonline.org"
+                                    "url": "https://player.twitch.tv/?channel=thegrefg&parent=teleonline.org"
                                 },
                                 {
                                     "format": "youtube",
@@ -12225,7 +12246,7 @@
                             "options": [
                                 {
                                     "format": "stream",
-                                    "url": "https://player.twitch.tv/?channel=Rubius&parent=play.teleonline.org"
+                                    "url": "https://player.twitch.tv/?channel=Rubius&parent=teleonline.org"
                                 },
                                 {
                                     "format": "youtube",
@@ -12266,7 +12287,7 @@
                             "options": [
                                 {
                                     "format": "stream",
-                                    "url": "https://player.twitch.tv/?channel=juansguarnizo&parent=play.teleonline.org"
+                                    "url": "https://player.twitch.tv/?channel=juansguarnizo&parent=teleonline.org"
                                 },
                                 {
                                     "format": "youtube",
@@ -12286,7 +12307,7 @@
                             "options": [
                                 {
                                     "format": "stream",
-                                    "url": "https://player.twitch.tv/?channel=elxokas&parent=play.teleonline.org"
+                                    "url": "https://player.twitch.tv/?channel=elxokas&parent=teleonline.org"
                                 },
                                 {
                                     "format": "youtube",
@@ -12326,7 +12347,7 @@
                             "options": [
                                 {
                                     "format": "stream",
-                                    "url": "https://player.twitch.tv/?channel=iamcristinini&parent=play.teleonline.org"
+                                    "url": "https://player.twitch.tv/?channel=iamcristinini&parent=teleonline.org"
                                 },
                                 {
                                     "format": "youtube",
@@ -12346,7 +12367,7 @@
                             "options": [
                                 {
                                     "format": "stream",
-                                    "url": "https://player.twitch.tv/?channel=biyin_&parent=play.teleonline.org"
+                                    "url": "https://player.twitch.tv/?channel=biyin_&parent=teleonline.org"
                                 },
                                 {
                                     "format": "youtube",
@@ -12366,7 +12387,7 @@
                             "options": [
                                 {
                                     "format": "stream",
-                                    "url": "https://player.twitch.tv/?channel=lolitofdez&parent=play.teleonline.org"
+                                    "url": "https://player.twitch.tv/?channel=lolitofdez&parent=teleonline.org"
                                 },
                                 {
                                     "format": "youtube",
@@ -12406,7 +12427,7 @@
                             "options": [
                                 {
                                     "format": "stream",
-                                    "url": "https://player.twitch.tv/?channel=kingsleague&parent=play.teleonline.org"
+                                    "url": "https://player.twitch.tv/?channel=kingsleague&parent=teleonline.org"
                                 },
                                 {
                                     "format": "youtube",
@@ -12426,7 +12447,7 @@
                             "options": [
                                 {
                                     "format": "stream",
-                                    "url": "https://player.twitch.tv/?channel=gerardromero&parent=play.teleonline.org"
+                                    "url": "https://player.twitch.tv/?channel=gerardromero&parent=teleonline.org"
                                 },
                                 {
                                     "format": "youtube",
@@ -12706,7 +12727,7 @@
                             "options": [
                                 {
                                     "format": "stream",
-                                    "url": "https://player.twitch.tv/?channel=knekro&parent=play.teleonline.org"
+                                    "url": "https://player.twitch.tv/?channel=knekro&parent=teleonline.org"
                                 },
                                 {
                                     "format": "youtube",
@@ -12719,6 +12740,25 @@
                             "fecha_autorizacion": "2026-09-23"
                         }
                     ]
+                }
+            ]
+        },
+        {
+            "name": "Streaming",
+            "channels": [
+                {
+                    "name": "Linea de cal",
+                    "web": "https://www.youtube.com/@linea_d_cal",
+                    "logo": "https://teleonline.org/wp-content/uploads/2026/11/linea_d_cal.jpg",
+                    "nivel": "1",
+                    "options": [
+                        {
+                            "id": "manual_1",
+                            "format": "iframe",
+                            "url": "https://www.youtube.com/@linea_d_cal"
+                        }
+                    ],
+                    "extra_info": []
                 }
             ]
         }
