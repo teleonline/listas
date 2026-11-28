@@ -417,7 +417,7 @@
                             "nivel": "2",
                             "options": [
                                 {
-                                    "format": "m3u8",
+                                    "format": "youtube",
                                     "url": "https://www.youtube.com/@La_Septima_TV"
                                 }
                             ],
