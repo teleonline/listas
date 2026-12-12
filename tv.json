@@ -420,6 +420,19 @@
                             ],
                             "epg_id": "",
                             "country": "🇪🇸 España"
+                        },
+                        {
+                            "name": "Squirrel",
+                            "web": "",
+                            "logo": "https://teleonline.org/wp-content/uploads/2019/02/Squirrel_TV_logo_teleonline-e1743428335525.png",
+                            "nivel": "1",
+                            "options": [
+                                {
+                                    "format": "m3u8",
+                                    "url": "https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8"
+                                }
+                            ],
+                            "extra_info": []
                         }
                     ]
                 },
