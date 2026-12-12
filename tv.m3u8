@@ -10,6 +10,8 @@ https://live-edge-eu-1.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/livel
 https://streaming-1.eltorotv.com/lb0/eltorotv-streaming-web/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="RNE para todos" tvg-logo="https://graph.facebook.com/radionacionalrne/picture?width=200&amp;height=200" group-title="🇪🇸 España",RNE para todos
 https://ztnr.rtve.es/ztnr/6688753.m3u8
+#EXTINF:-1 tvg-id="BOM.Cine.es" tvg-name="BOM Cine" tvg-logo="https://teleonline.org/wp-content/uploads/tlo-logos/bom-cine-61ca60c7.png" group-title="🇪🇸 España",BOM Cine
+https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
 #EXTINF:-1 tvg-id="Castilla-La.Mancha.Media.es" tvg-name="Castilla-La Mancha Media" tvg-logo="https://graph.facebook.com/CMMediaes/picture?width=200&amp;height=200" group-title="🇪🇸 España",Castilla-La Mancha Media
 https://cdnapisec.kaltura.com/p/2288691/sp/228869100/playManifest/entryId/1_gnz6ity9/protocol/https/format/applehttp/a.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Star TVE" tvg-logo="https://teleonline.org/wp-content/uploads/tlo-logos/star-tve-1ca02041.png" group-title="🇪🇸 España",Star TVE
