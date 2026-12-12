@@ -429,7 +429,20 @@
                             "options": [
                                 {
                                     "format": "m3u8",
-                                    "url": "https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8"
+                                    "url": "https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8"
+                                }
+                            ],
+                            "extra_info": []
+                        },
+                        {
+                            "name": "Squirrel 2",
+                            "web": "",
+                            "logo": "https://teleonline.org/wp-content/uploads/2026/12/BDv4ubA.png",
+                            "nivel": "2",
+                            "options": [
+                                {
+                                    "format": "m3u8",
+                                    "url": "https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8"
                                 }
                             ],
                             "extra_info": []
