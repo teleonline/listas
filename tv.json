@@ -424,7 +424,7 @@
                         {
                             "name": "Squirrel",
                             "web": "",
-                            "logo": "https://teleonline.org/wp-content/uploads/2019/02/Squirrel_TV_logo_teleonline-e1743428335525.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/squirrel-b3dee8f8.png",
                             "nivel": "1",
                             "options": [
                                 {
@@ -437,7 +437,7 @@
                         {
                             "name": "Squirrel 2",
                             "web": "",
-                            "logo": "https://teleonline.org/wp-content/uploads/2026/12/BDv4ubA.png",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/squirrel-2-60ef5eb4.png",
                             "nivel": "2",
                             "options": [
                                 {
@@ -1213,7 +1213,7 @@
                         {
                             "name": "Teledeporte 2",
                             "web": "",
-                            "logo": "https://img2.rtve.es/css/rtve.directos/logos_cadenas/tv-teledeporte_nac.svg",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/teledeporte-2-d6d1a091.png",
                             "epg_id": "TDP2.TV",
                             "options": [
                                 {
@@ -1226,7 +1226,7 @@
                         {
                             "name": "Teledeporte 3",
                             "web": "",
-                            "logo": "https://img2.rtve.es/css/rtve.directos/logos_cadenas/tv-teledeporte_nac.svg",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/teledeporte-3-d6d1a091.png",
                             "epg_id": "TDP3.TV",
                             "options": [
                                 {
@@ -1239,7 +1239,7 @@
                         {
                             "name": "Teledeporte 4",
                             "web": "",
-                            "logo": "https://img2.rtve.es/css/rtve.directos/logos_cadenas/tv-teledeporte_nac.svg",
+                            "logo": "https://teleonline.org/wp-content/uploads/tlo-logos/teledeporte-4-d6d1a091.png",
                             "epg_id": "TDP4.TV",
                             "options": [
                                 {
