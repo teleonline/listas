@@ -10665,20 +10665,6 @@
                             "epg_id": "",
                             "options": [],
                             "nivel": "1"
-                        },
-                        {
-                            "name": "Replay",
-                            "web": "https://replaytv.es/",
-                            "logo": "https://teleonline.org/wp-content/uploads/2026/12/replaytv-logo.jpg",
-                            "nivel": "2",
-                            "options": [
-                                {
-                                    "format": "m3u8",
-                                    "url": "https://geo.dailymotion.com/player/x1k3pa.html?video=k5cyQ3rl70nCl7Fhb5W"
-                                }
-                            ],
-                            "epg_id": "",
-                            "country": "🇪🇸 España"
                         }
                     ]
                 },
@@ -10822,6 +10808,20 @@
                 {
                     "name": "Deportivos",
                     "channels": [
+{
+                            "name": "Replay",
+                            "web": "https://replaytv.es/",
+                            "logo": "https://teleonline.org/wp-content/uploads/2026/12/replaytv-logo.jpg",
+                            "nivel": "2",
+                            "options": [
+                                {
+                                    "format": "m3u8",
+                                    "url": "https://geo.dailymotion.com/player/x1k3pa.html?video=k5cyQ3rl70nCl7Fhb5W"
+                                }
+                            ],
+                            "epg_id": "",
+                            "country": "🇪🇸 España"
+                        },
                         {
                             "name": "Olympic Channel TV",
                             "web": "https://olympics.com/es/live/",
